@@ -1,0 +1,14 @@
+# Godot
+.godot/
+/android/
+
+# Exported builds
+/build/
+export_credentials.cfg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
